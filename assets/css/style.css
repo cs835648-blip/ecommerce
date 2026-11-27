@@ -1,0 +1,58 @@
+:root{
+  --verde-900:#16301f; --verde-800:#1f3d2e; --verde-600:#3f7a5a; --verde-300:#a9ccb5; --verde-100:#e8f0e6;
+  --creme:#faf8f1; --dourado:#b79b5b; --texto:#26332b;
+}
+body{font-family:'Jost',sans-serif;background:var(--creme);color:var(--texto);}
+h1,h2,h3,h4,.brand{font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--verde-800);}
+a{color:var(--verde-600);} a:hover{color:var(--verde-800);}
+
+/* Navbar */
+.navbar-da{background:var(--verde-800);}
+.navbar-da .brand{font-size:1.9rem;color:#fff;letter-spacing:.04em;text-decoration:none;}
+.navbar-da .brand span{color:var(--dourado);font-style:italic;}
+.navbar-da .nav-link{color:#dbe8dd;letter-spacing:.05em;font-size:.92rem;text-transform:uppercase;}
+.navbar-da .nav-link:hover{color:#fff;}
+.badge-cart{background:var(--dourado);color:#fff;}
+
+/* Botões */
+.btn-da{background:var(--verde-600);border:0;color:#fff;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem;padding:.7rem 1.5rem;border-radius:0;}
+.btn-da:hover{background:var(--verde-800);color:#fff;}
+.btn-outline-da{border:1px solid var(--verde-600);color:var(--verde-600);border-radius:0;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem;}
+.btn-outline-da:hover{background:var(--verde-600);color:#fff;}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--verde-900),var(--verde-600));color:#fff;padding:5rem 0;position:relative;overflow:hidden;}
+.hero:after{content:"";position:absolute;right:-80px;top:-80px;width:380px;height:380px;border-radius:50%;background:rgba(255,255,255,.06);}
+.hero h1{color:#fff;font-size:3.4rem;line-height:1.1;}
+.hero p{color:#dbe8dd;font-size:1.15rem;max-width:520px;}
+.hero .eyebrow{color:var(--dourado);letter-spacing:.3em;text-transform:uppercase;font-size:.8rem;}
+
+/* Cards de produto */
+.card-prod{border:0;border-radius:0;background:#fff;box-shadow:0 2px 14px rgba(31,61,46,.07);transition:.25s;height:100%;}
+.card-prod:hover{transform:translateY(-4px);box-shadow:0 10px 26px rgba(31,61,46,.15);}
+.card-prod img{aspect-ratio:1/1;object-fit:cover;width:100%;}
+.card-prod .cat{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dourado);}
+.card-prod .nome{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--verde-800);text-decoration:none;}
+.preco{font-size:1.2rem;color:var(--verde-600);font-weight:500;}
+.tag-esgotado{position:absolute;top:12px;left:12px;background:var(--verde-900);color:#fff;font-size:.7rem;letter-spacing:.15em;padding:.3rem .7rem;text-transform:uppercase;}
+
+/* Filtros */
+.pill{display:inline-block;padding:.45rem 1.2rem;border:1px solid var(--verde-300);color:var(--verde-800);text-decoration:none;margin:0 .3rem .5rem 0;font-size:.9rem;}
+.pill:hover,.pill.ativo{background:var(--verde-800);color:#fff;border-color:var(--verde-800);}
+
+.secao-titulo{text-align:center;margin-bottom:2rem;}
+.secao-titulo h2{font-size:2.4rem;}
+.secao-titulo .linha{width:60px;height:2px;background:var(--dourado);margin:.6rem auto 0;}
+
+/* Formulários e tabelas */
+.form-control,.form-select{border-radius:0;border-color:var(--verde-300);}
+.form-control:focus,.form-select:focus{border-color:var(--verde-600);box-shadow:0 0 0 .2rem rgba(63,122,90,.15);}
+.box{background:#fff;padding:2rem;box-shadow:0 2px 14px rgba(31,61,46,.07);}
+.table thead th{background:var(--verde-100);color:var(--verde-800);font-weight:500;border:0;}
+.pay-opt{border:1px solid var(--verde-300);padding:1rem;cursor:pointer;display:block;}
+.pay-opt:has(input:checked){border-color:var(--verde-600);background:var(--verde-100);}
+.subnav-admin{background:var(--verde-100);border-bottom:1px solid var(--verde-300);}
+.subnav-admin a{display:inline-block;padding:.8rem 1.2rem;text-decoration:none;color:var(--verde-800);}
+.subnav-admin a:hover,.subnav-admin a.ativo{background:var(--verde-800);color:#fff;}
+footer{background:var(--verde-900);color:#b8cfbf;}
+footer .brand{color:#fff;}
